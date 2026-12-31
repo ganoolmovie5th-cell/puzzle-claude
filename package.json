@@ -7,7 +7,8 @@
     "android": "npx expo start --android",
     "ios": "npx expo start --ios",
     "typecheck": "tsc --noEmit",
-    "postinstall": "rm -f node_modules/expo-file-system/tsconfig.json"
+    "postinstall": "rm -f node_modules/expo-file-system/tsconfig.json",
+    "test": "jest"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -25,8 +26,15 @@
     "zustand": "^5.0.5"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@types/react": "~19.3.0",
+    "jest": "~30.5.2",
     "typescript": "~6.0.3"
   },
-  "private": true
+  "private": true,
+  "jest": {
+    "testMatch": [
+      "**/*.test.ts"
+    ]
+  }
 }

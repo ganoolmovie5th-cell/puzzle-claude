@@ -72,5 +72,8 @@ MIT
 ## QA
 
 ```bash
+npm test
 npm run typecheck
 ```
+
+Tes: gerak ubin, solvability shuffle, bintang, format waktu, achievement (`src/core/puzzle.test.ts`).

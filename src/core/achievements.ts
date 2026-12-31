@@ -19,7 +19,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'speed_5x5', name: 'Speed Demon 5×5', icon: '🔥', description: 'Selesaikan 5×5 dalam < 2 menit', check: (_, b) => (b['5x5'] ?? Infinity) < 120000 },
   { id: 'try_6x6', name: 'Expert Mode', icon: '🎯', description: 'Selesaikan puzzle 6×6', check: (h) => h.some((e) => e.difficulty === '6x6') },
   { id: 'try_7x7', name: 'Insane Mode', icon: '🤯', description: 'Selesaikan puzzle 7×7', check: (h) => h.some((e) => e.difficulty === '7x7') },
-  { id: 'all_3star', name: 'Perfect Run', icon: '⭐', description: 'Dapatkan 3 bintang di semua difficulty', check: (_, b) => {
+  { id: 'all_3star', name: 'Perfect Run', icon: '⭐', description: 'Dapatkan 3 bintang di 3×3, 4×4, dan 5×5', check: (_, b) => {
     return (b['3x3'] ?? Infinity) < 30000 && (b['4x4'] ?? Infinity) < 60000 && (b['5x5'] ?? Infinity) < 120000;
   }},
   { id: 'min_moves_3x3', name: 'Efficient 3×3', icon: '🧠', description: 'Selesaikan 3×3 dalam < 15 langkah', check: (h) => h.some((e) => e.difficulty === '3x3' && e.moves < 15) },
